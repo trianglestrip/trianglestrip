@@ -14,8 +14,8 @@
 
 <!-- START gadpp -->
 **trianglestrip/MixModelViewer**
-- Round 7: instance colors, mesh conditioning, physical grid bucketing, e… · [7e9bad3](https://github.com/trianglestrip/MixModelViewer/commit/7e9bad3ad6edf220746fe794dc5b8d6434931f2c)
-- Round 6: CPU profiling macros, signal/slot decoupling, Taskflow paralle… · [591fb07](https://github.com/trianglestrip/MixModelViewer/commit/591fb074d362f273955819112fed454235180c80)
+- viewer/converter: two-sided display by default, closed-mesh orientation… · [33643bf](https://github.com/trianglestrip/MixModelViewer/commit/33643bf02828d379371016f8f909aa7868c93f0f)
+- cull: proxy/LOD size estimate uses the true world bound radius · [820acf8](https://github.com/trianglestrip/MixModelViewer/commit/820acf8e5e2c7d85cf66fa03fd0b819aa8877fce)
 
 **trianglestrip/tidewater**
 - Faster startup (no blocking pipeline compiles) + Chinese localization · [2b89a44](https://github.com/trianglestrip/tidewater/commit/2b89a44103c31a03ebed58f847c078758e52f576)
