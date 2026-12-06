@@ -14,8 +14,8 @@
 
 <!-- START gadpp -->
 **trianglestrip/MixModelViewer**
+- viewer: opaque rendering by default (approximate transparency was hidin… · [183c946](https://github.com/trianglestrip/MixModelViewer/commit/183c946ecafe624285678202c10770592f382ab2)
 - viewer/converter: two-sided display by default, closed-mesh orientation… · [33643bf](https://github.com/trianglestrip/MixModelViewer/commit/33643bf02828d379371016f8f909aa7868c93f0f)
-- cull: proxy/LOD size estimate uses the true world bound radius · [820acf8](https://github.com/trianglestrip/MixModelViewer/commit/820acf8e5e2c7d85cf66fa03fd0b819aa8877fce)
 
 **trianglestrip/tidewater**
 - Faster startup (no blocking pipeline compiles) + Chinese localization · [2b89a44](https://github.com/trianglestrip/tidewater/commit/2b89a44103c31a03ebed58f847c078758e52f576)
