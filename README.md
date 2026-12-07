@@ -14,8 +14,8 @@
 
 <!-- START gadpp -->
 **trianglestrip/MixModelViewer**
-- viewer: opaque rendering by default (approximate transparency was hidin… · [183c946](https://github.com/trianglestrip/MixModelViewer/commit/183c946ecafe624285678202c10770592f382ab2)
-- viewer/converter: two-sided display by default, closed-mesh orientation… · [33643bf](https://github.com/trianglestrip/MixModelViewer/commit/33643bf02828d379371016f8f909aa7868c93f0f)
+- Recover P0/P1 shader and format pipeline changes from stash · [e927d14](https://github.com/trianglestrip/MixModelViewer/commit/e927d14181942b8cbd4ea7e0d73fc870e003ea3c)
+- Add on-demand GPU tile/geometry residency with LRU eviction · [d39805a](https://github.com/trianglestrip/MixModelViewer/commit/d39805a08e36c123b88ada1785810ac21be61247)
 
 **trianglestrip/tidewater**
 - Faster startup (no blocking pipeline compiles) + Chinese localization · [2b89a44](https://github.com/trianglestrip/tidewater/commit/2b89a44103c31a03ebed58f847c078758e52f576)
