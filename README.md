@@ -14,8 +14,8 @@
 
 <!-- START gadpp -->
 **trianglestrip/MixModelViewer**
-- Recover P0/P1 shader and format pipeline changes from stash · [e927d14](https://github.com/trianglestrip/MixModelViewer/commit/e927d14181942b8cbd4ea7e0d73fc870e003ea3c)
-- Add on-demand GPU tile/geometry residency with LRU eviction · [d39805a](https://github.com/trianglestrip/MixModelViewer/commit/d39805a08e36c123b88ada1785810ac21be61247)
+- render: gather visible instances into per-instance attributes · [9560e7f](https://github.com/trianglestrip/MixModelViewer/commit/9560e7fa95fd1f62253e65addda70c9907871e19)
+- docs: record the per-instance Hi-Z negative result (no LOD) · [f9be4d6](https://github.com/trianglestrip/MixModelViewer/commit/f9be4d6538beca87a97109d825e85369f6a1d7ec)
 
 **trianglestrip/tidewater**
 - Faster startup (no blocking pipeline compiles) + Chinese localization · [2b89a44](https://github.com/trianglestrip/tidewater/commit/2b89a44103c31a03ebed58f847c078758e52f576)
