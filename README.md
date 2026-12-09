@@ -14,8 +14,8 @@
 
 <!-- START gadpp -->
 **trianglestrip/MixModelViewer**
-- render: gather visible instances into per-instance attributes · [9560e7f](https://github.com/trianglestrip/MixModelViewer/commit/9560e7fa95fd1f62253e65addda70c9907871e19)
-- docs: record the per-instance Hi-Z negative result (no LOD) · [f9be4d6](https://github.com/trianglestrip/MixModelViewer/commit/f9be4d6538beca87a97109d825e85369f6a1d7ec)
+- docs: record round 45 scheduling findings in AGENTS.md · [e5d2e70](https://github.com/trianglestrip/MixModelViewer/commit/e5d2e70f4e0f4268299fa76d958c03912df864b8)
+- sched: enable cost-weighted budget by default (--no-cost-budget to reve… · [6616bf6](https://github.com/trianglestrip/MixModelViewer/commit/6616bf65d79e256b7fa4c6808147b0817594d711)
 
 **trianglestrip/tidewater**
 - Faster startup (no blocking pipeline compiles) + Chinese localization · [2b89a44](https://github.com/trianglestrip/tidewater/commit/2b89a44103c31a03ebed58f847c078758e52f576)
