@@ -14,8 +14,8 @@
 
 <!-- START gadpp -->
 **trianglestrip/MixModelViewer**
-- docs: record round 45 scheduling findings in AGENTS.md · [e5d2e70](https://github.com/trianglestrip/MixModelViewer/commit/e5d2e70f4e0f4268299fa76d958c03912df864b8)
-- sched: enable cost-weighted budget by default (--no-cost-budget to reve… · [6616bf6](https://github.com/trianglestrip/MixModelViewer/commit/6616bf65d79e256b7fa4c6808147b0817594d711)
+- viewer: restore VRAM policy settings; converter warns on dropped vertex… · [29c6b77](https://github.com/trianglestrip/MixModelViewer/commit/29c6b77a2e5ba7ae292d68c3570023c743b253b3)
+- converter: extract textures via WIC (texture pipeline complete) · [3adadc6](https://github.com/trianglestrip/MixModelViewer/commit/3adadc6e9376484a1396191041d539cb1916ccd1)
 
 **trianglestrip/tidewater**
 - Faster startup (no blocking pipeline compiles) + Chinese localization · [2b89a44](https://github.com/trianglestrip/tidewater/commit/2b89a44103c31a03ebed58f847c078758e52f576)
