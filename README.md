@@ -14,8 +14,8 @@
 
 <!-- START gadpp -->
 **trianglestrip/MixModelViewer**
-- viewer: restore VRAM policy settings; converter warns on dropped vertex… · [29c6b77](https://github.com/trianglestrip/MixModelViewer/commit/29c6b77a2e5ba7ae292d68c3570023c743b253b3)
-- converter: extract textures via WIC (texture pipeline complete) · [3adadc6](https://github.com/trianglestrip/MixModelViewer/commit/3adadc6e9376484a1396191041d539cb1916ccd1)
+- Specular anti-aliasing: filter the GGX roughness by normal variance · [4f7c271](https://github.com/trianglestrip/MixModelViewer/commit/4f7c2715430284cdfb47a3dbda06ec7259aca839)
+- Add SH image-based ambient lighting (IBL) · [343d5c8](https://github.com/trianglestrip/MixModelViewer/commit/343d5c822d5953e0b837507428e1d7e6d5908b27)
 
 **trianglestrip/tidewater**
 - Faster startup (no blocking pipeline compiles) + Chinese localization · [2b89a44](https://github.com/trianglestrip/tidewater/commit/2b89a44103c31a03ebed58f847c078758e52f576)
