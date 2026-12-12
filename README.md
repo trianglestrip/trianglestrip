@@ -14,8 +14,8 @@
 
 <!-- START gadpp -->
 **trianglestrip/MixModelViewer**
-- Specular anti-aliasing: filter the GGX roughness by normal variance · [4f7c271](https://github.com/trianglestrip/MixModelViewer/commit/4f7c2715430284cdfb47a3dbda06ec7259aca839)
-- Add SH image-based ambient lighting (IBL) · [343d5c8](https://github.com/trianglestrip/MixModelViewer/commit/343d5c822d5953e0b837507428e1d7e6d5908b27)
+- docs: front-to-back opaque ordering measured no gain (reverted) · [d8b3411](https://github.com/trianglestrip/MixModelViewer/commit/d8b34119c8debc086afad11d992a21e2d5eb3617)
+- viewer: automatic backface culling for watertight models (kFlagAllClose… · [987ae48](https://github.com/trianglestrip/MixModelViewer/commit/987ae4852fc16dca902c597eed24f840a1997be8)
 
 **trianglestrip/tidewater**
 - Faster startup (no blocking pipeline compiles) + Chinese localization · [2b89a44](https://github.com/trianglestrip/tidewater/commit/2b89a44103c31a03ebed58f847c078758e52f576)
