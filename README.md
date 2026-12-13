@@ -14,8 +14,8 @@
 
 <!-- START gadpp -->
 **trianglestrip/MixModelViewer**
-- docs: front-to-back opaque ordering measured no gain (reverted) · [d8b3411](https://github.com/trianglestrip/MixModelViewer/commit/d8b34119c8debc086afad11d992a21e2d5eb3617)
-- viewer: automatic backface culling for watertight models (kFlagAllClose… · [987ae48](https://github.com/trianglestrip/MixModelViewer/commit/987ae4852fc16dca902c597eed24f840a1997be8)
+- ao: fix the GTAO slice-direction sign (convex sanity check) · [8217e36](https://github.com/trianglestrip/MixModelViewer/commit/8217e36c6e491b73c43ed6b78fae0db4d7f83f61)
+- ao: restrict the composite to attachment 0; orient normals; add --ssao-… · [2eabcc3](https://github.com/trianglestrip/MixModelViewer/commit/2eabcc3cc72e30dd202e411745925da3048f2b89)
 
 **trianglestrip/tidewater**
 - Faster startup (no blocking pipeline compiles) + Chinese localization · [2b89a44](https://github.com/trianglestrip/tidewater/commit/2b89a44103c31a03ebed58f847c078758e52f576)
