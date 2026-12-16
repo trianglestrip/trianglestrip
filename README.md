@@ -14,8 +14,8 @@
 
 <!-- START gadpp -->
 **trianglestrip/MixModelViewer**
-- ao: fix the GTAO slice-direction sign (convex sanity check) · [8217e36](https://github.com/trianglestrip/MixModelViewer/commit/8217e36c6e491b73c43ed6b78fae0db4d7f83f61)
-- ao: restrict the composite to attachment 0; orient normals; add --ssao-… · [2eabcc3](https://github.com/trianglestrip/MixModelViewer/commit/2eabcc3cc72e30dd202e411745925da3048f2b89)
+- converter: texture lookup fallback + --texture-max-size; textured Sponza · [48fe78d](https://github.com/trianglestrip/MixModelViewer/commit/48fe78dd6b4427d83b30405e2b4a03c623f19b15)
+- viewer: load the IBL environment by default (studio) · [f435206](https://github.com/trianglestrip/MixModelViewer/commit/f435206af9b342bc5fd3a95723e72ffa045e83cd)
 
 **trianglestrip/tidewater**
 - Faster startup (no blocking pipeline compiles) + Chinese localization · [2b89a44](https://github.com/trianglestrip/tidewater/commit/2b89a44103c31a03ebed58f847c078758e52f576)
